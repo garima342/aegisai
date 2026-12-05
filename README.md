@@ -2,7 +2,6 @@
 
 AegisAI is a pre-deployment AI/ML risk auditing platform that evaluates datasets, models, LLM endpoints, and governance documentation to produce a deterministic `0–100` risk score (higher = riskier) and an audit-ready PDF/JSON report.
 
-**Team:** Garima Sethi (`25MCAN0293`), Ankita Sharma (`25MCAN0033`)
 
 ---
 
